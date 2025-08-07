@@ -1,0 +1,10 @@
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  color: rgb(175, 16, 16);
+  text-align: center;
+}
+
+p.dotted {border-style: dotted;}
